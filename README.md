@@ -4,14 +4,15 @@
 
 - 产品页：https://product.maynor1024.live/
 - 编辑器：https://editor.maynor1024.live/
-- Edge 商店：https://microsoftedge.microsoft.com/addons/detail/dmcofieibhiconcpflacmblnkpklhnho
-- 扩展安装包：https://editor.maynor1024.live/MaynorAI-article-sync-extension.zip
+- Chrome 商店（稳定版）：https://chromewebstore.google.com/detail/maynorai%E6%96%87%E7%AB%A0%E5%90%8C%E6%AD%A5%E5%8A%A9%E6%89%8B/edmlnbenfbomapgieigdofeepggfefhp?hl=zh-CN
+- Edge 商店（稳定版）：https://microsoftedge.microsoft.com/addons/detail/dmcofieibhiconcpflacmblnkpklhnho
+- 开发版安装包：https://editor.maynor1024.live/MaynorAI-article-sync-extension.zip
 
 ![MaynorAI 文章同步助手首页](https://product.maynor1024.live/docs/hero.png)
 
 ## 三步开始使用
 
-Edge 用户可从 Microsoft Edge 商店安装，其他浏览器请下载官方安装包并在 Chrome 中加载。在浏览器里登录各目标平台；若要做矩阵号，用隐私窗口添加账号，不必退出当前登录（需允许扩展在 InPrivate / 隐私窗口中运行）。然后登录 MaynorAI 编辑器，写作并同步为草稿。
+Chrome 用户可从 Chrome 网上应用店安装稳定版，Edge 用户可从 Microsoft Edge 商店安装稳定版。若要使用开发版，请下载本页提供的安装包，解压后在浏览器中以开发人员模式加载；开发版不是商店里的稳定版。在浏览器里登录各目标平台；若要做矩阵号，用隐私窗口添加账号，不必退出当前登录（需允许扩展在 InPrivate / 隐私窗口中运行）。然后登录 MaynorAI 编辑器，写作并同步为草稿。
 
 ![安装教程](https://product.maynor1024.live/docs/install.png)
 

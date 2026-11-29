@@ -63,7 +63,7 @@ button,input{font:inherit}
   font-weight:800;font-size:15px;letter-spacing:-.04em;flex:0 0 auto;
   font-family:Inter,ui-sans-serif,system-ui,sans-serif;
 }
-.nav-center{display:flex;justify-content:center;gap:28px}
+.nav-center{display:flex;justify-content:center;gap:18px}
 .nav-center a{color:#475569;font-size:14px;font-weight:500}
 .nav-center a:hover{color:var(--ink)}
 .header-cta{
@@ -109,6 +109,10 @@ button,input{font:inherit}
 }
 .hero-link:hover{text-decoration:underline}
 .hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero-fine{
+  margin:14px auto 0;max-width:720px;
+  color:var(--muted);font-size:13px;line-height:1.7;
+}
 .btn{
   display:inline-flex;align-items:center;justify-content:center;gap:8px;
   height:48px;padding:0 26px;border-radius:999px;font-size:16px;font-weight:600;
@@ -378,7 +382,7 @@ button,input{font:inherit}
 .site-footer{background:var(--footer);color:#94a3b8;padding:22px 0}
 .site-footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .site-footer .brand{color:#fff}
-.foot-links{display:flex;gap:20px;font-size:13px}
+.foot-links{display:flex;flex-wrap:wrap;gap:20px;font-size:13px}
 .foot-links a:hover{color:#fff}
 .copyright{font-size:13px}
 
