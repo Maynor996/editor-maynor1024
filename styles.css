@@ -74,6 +74,37 @@ button,input{font:inherit}
   font-size:14px;font-weight:600;
 }
 .header-cta:hover{background:var(--brand-soft)}
+.header-actions{
+  justify-self:end;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  min-width:0;
+}
+.github-badge{
+  display:inline-flex;
+  align-items:center;
+  flex:0 0 auto;
+  line-height:0;
+  color:var(--ink);
+  border-radius:6px;
+}
+.github-badge:hover{opacity:.82}
+.github-badge-shield{
+  display:block;
+  height:20px;
+  width:auto;
+  max-width:none;
+}
+.github-badge-icon{
+  display:none;
+  width:32px;
+  height:32px;
+  place-items:center;
+  border-radius:8px;
+  color:#24292f;
+}
+.github-badge-icon svg{display:block}
 .menu-btn{
   display:none;justify-self:end;width:40px;height:40px;border:0;background:transparent;cursor:pointer;
   border-radius:8px;
@@ -417,6 +448,9 @@ button,input{font:inherit}
   .hero-stats div+div{border-left:0;border-top:1px solid var(--line)}
   .hero-actions .btn{width:100%}
   .setup-top{flex-direction:column}
+  .header-actions{gap:6px}
+  .github-badge-shield{display:none}
+  .github-badge-icon{display:grid}
 }
 
 /* Privacy / legal page */
